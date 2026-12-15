@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block title %}TaskSuite Home{% endblock %}{% block content %}
+<section class="hero"><p class="eyebrow">THREE FULL-STACK PROJECTS</p><h1>Build, share and manage<br>everything in one place.</h1><p>A Django-powered online store. Browse products, manage your cart and place orders.</p>
+{% if not user.is_authenticated %}<a class="btn" href="{% url 'signup' %}">Create free account</a>{% endif %}</section>
+<div class="cards">
+<a class="card" href="/store/"><span>01 / COMMERCE</span><h2>Online Store</h2><p>Browse products, add to cart and place orders.</p><b>Explore store →</b></a>
+<a class="card" href="/store/"><span>02 / COMMUNITY</span><h2>Online Store</h2><p>Publish posts, comment, like and follow users.</p><b>Open social →</b></a>
+<a class="card" href="/store/"><span>03 / PRODUCTIVITY</span><h2>Order Management</h2><p>Create team projects, assign tasks and track progress.</p><b>Manage projects →</b></a></div>{% endblock %}
